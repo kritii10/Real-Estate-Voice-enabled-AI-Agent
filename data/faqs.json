@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What documents are required for site visit booking?",
+    "answer": "We typically need the visitor name, phone number, preferred date, preferred time slot, and the property or area they want to visit."
+  },
+  {
+    "question": "Do you help with home loans?",
+    "answer": "Yes, the sales team can connect buyers with partner banks for basic home loan assistance and eligibility checks."
+  },
+  {
+    "question": "Can I schedule a callback instead of a visit?",
+    "answer": "Yes, buyers and renters can request a callback from an agent instead of a site visit."
+  },
+  {
+    "question": "What happens after I share my requirements?",
+    "answer": "The assistant shortlists relevant properties, saves your lead details, and an agent can follow up with pricing, negotiations, and next steps."
+  },
+  {
+    "question": "Do you support rental and purchase inquiries?",
+    "answer": "Yes, the assistant can capture both rental and purchase requirements and suggest suitable listings."
+  },
+  {
+    "question": "Can the assistant negotiate price or give legal advice?",
+    "answer": "No. Pricing negotiation, legal questions, and agreement-specific advice are handed off to a human agent."
+  }
+]
+
